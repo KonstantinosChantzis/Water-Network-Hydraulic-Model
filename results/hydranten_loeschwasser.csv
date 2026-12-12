@@ -1,0 +1,15 @@
+﻿hydrant_id;node_id;Q_verfuegbar_m3h;p_bei_bedarf_m;status
+H01;K0001;200.0;69.9;ausreichend
+H02;K0004;200.0;58.57;ausreichend
+H03;K0007;200.0;44.37;ausreichend
+H04;K0200;200.0;69.97;ausreichend
+H05;K0203;200.0;57.14;ausreichend
+H06;K0206;200.0;45.3;ausreichend
+H07;K0402;200.0;52.1;ausreichend
+H08;K0404;200.0;44.77;ausreichend
+H09;K0406;30.5;-58.4;nicht ausreichend
+H10;K0507;15.2;-106.08;nicht ausreichend
+H11;K0501;200.0;54.0;ausreichend
+H12;K0504;200.0;40.84;ausreichend
+H13;S02_2;117.2;24.92;ausreichend
+H14;S01_2;147.7;41.42;ausreichend

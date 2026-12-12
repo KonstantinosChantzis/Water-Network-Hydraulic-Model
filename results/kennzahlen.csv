@@ -1,0 +1,24 @@
+﻿Kennzahl;Wert;Einheit
+Knoten (Verbrauch);54;
+Leitungen;83;
+Leitungslänge;9.92;km
+Gebäude zugeordnet;221;
+Einwohner;5174;
+Tagesverbrauch;764.6;m³/d
+Mittlerer Verbrauch;8.85;l/s
+Spitzenverbrauch;15.27;l/s
+Spitzenstunde;7;Uhr
+Kleinster Druck;21.04;m
+Größter Druck;75.91;m
+Knoten mit Druckmangel (< 25 m);2;
+Knoten mit Überdruck (> 80 m);0;
+Größte Geschwindigkeit;0.276;m/s
+Leitungen zu schnell (> 1.5 m/s);0;
+Leitungen mit Stagnationsgefahr (< 0.02 m/s);14;
+Hydranten geprüft;14;
+Hydranten ausreichend (≥ 96 m³/h bei 1.5 bar);12;
+Hydranten nicht ausreichend;2;
+Löschwasser-Szenario am Hydranten;H10;
+Löschwasser geliefert (Szenario, PDD);33.2;m³/h
+Kleinster Druck im Löschfall;1.79;m
+Knoten unter 1,5 bar im Löschfall;4;
